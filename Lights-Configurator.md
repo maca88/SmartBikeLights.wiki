@@ -1,6 +1,3 @@
-Lights Configurator
-===================
-
 The Lights Configurator is used to setup ANT+ lights that are paired to the Garmin device, so that the correct light mode names and beam icons will be displayed on the screen. Additionally, it can be also used to setup the Smart control mode, which automatically controls the lights based on the configured filters.
 
 ## Garmin device and units
