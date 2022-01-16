@@ -40,9 +40,9 @@ For creating a filter, we need to first create a group filter by pressing on the
 
 Below are listed some examples on how to use filter groups:
 
-- [Taillight with solid mode in the nighttime and flashing mode in the daytime](https://maca88.github.io/SmartBikeLights/?c=IyMjMCw3MzQwNDQxNiMzLDMhTklHSFQ6MTo0OjFFczAscjAhREFZOjE6NzoxRXIwLHMwIToxOjA6MUQ9MSMjNSw0OlZhcmlhIDUxMCEyLDotMSxPZmY6MCExLFNvbGlkOjQhMSxEYXkgRmxhc2g6NyExLE5pZ2h0IEZsYXNoOjYjMDo6IzA6MCNCMjcxMyMjMiMwIzA=)
-- [Taillight with flashing mode in the daytime and solid mode when braking](https://maca88.github.io/SmartBikeLights/?c=IyMjMCw3MzQwNDQxNiMzLDMhQlJBS0U6MTo0OjFBWy0xMCFEQVk6MTo3OjFFcjAsczAhOjE6MDoxRD0xIyM1LDQ6VmFyaWEgNTEwITIsOi0xLE9mZjowITEsU29saWQ6NCExLERheSBGbGFzaDo3ITEsTmlnaHQgRmxhc2g6NiMwOjojMDowI0IyNzEzIyMyIzAjMA==)
-- [Headlight with high beam when over 30km/h in the nighttime, medium beam in the nighttime and flashing in the daytime](https://maca88.github.io/SmartBikeLights/?c=IzQ1ODc1MjAsMTk2NjQxIzUsNCFISUdIOjI6MToxQ104LjMzMzMzRXMwLHIwIU5JR0hUOjE6MjoxRXMwLHIwIURBWToxOjYzOjFFcjAsczAhOjE6MDoxRD0xIyMjNyw2OklvbiBQcm8gUlQhMiw6LTEsT2ZmOjAhMSxIaWdoOjEhMSxNZWRpdW06MiExLExvdzo1ITEsRGF5IEZsYXNoOjYzITEsTmlnaHQgRmxhc2g6NjIjIzA6OiMwOjAjQjI3MTMjMSMjMCMw)
+- [Taillight with solid mode in the nighttime and flashing mode in the daytime](https://maca88.github.io/SmartBikeLights/?c=IyMjMCw3MzQwNDQxNiMzLDMhTklHSFQ6MTo0OjA6MEVzMCxyMCFEQVk6MTo3OjA6MEVyMCxzMCE6MTowOjA6MEQ9MSMjNSw0OlZhcmlhIDUxMCEyLDotMSxPZmY6MCExLFNvbGlkOjQhMSxEYXkgRmxhc2g6NyExLE5pZ2h0IEZsYXNoOjYjMDo6IzA6MCNCMjcxMyMjMiMwIzA=)
+- [Taillight with flashing mode in the daytime and solid mode when braking](https://maca88.github.io/SmartBikeLights/?c=IyMjMCw3MzQwNDQxNiMzLDMhQlJBS0U6MTo0OjA6MEFbLTEwIURBWToxOjc6MDowRXIwLHMwIToxOjA6MDowRD0xIyM1LDQ6VmFyaWEgNTEwITIsOi0xLE9mZjowITEsU29saWQ6NCExLERheSBGbGFzaDo3ITEsTmlnaHQgRmxhc2g6NiMwOjojMDowI0IyNzEzIyMyIzAjMA==)
+- [Headlight with high beam when over 30km/h in the nighttime, medium beam in the nighttime and flashing in the daytime](https://maca88.github.io/SmartBikeLights/?c=IzQ1ODc1MjAsMTk2NjQxIzUsNCFISUdIOjI6MTowOjBDXTguMzMzMzNFczAscjAhTklHSFQ6MToyOjA6MEVzMCxyMCFEQVk6MTo2MzowOjBFcjAsczAhOjE6MDowOjBEPTEjIyM3LDY6SW9uIFBybyBSVCEyLDotMSxPZmY6MCExLEhpZ2g6MSExLE1lZGl1bToyITEsTG93OjUhMSxEYXkgRmxhc2g6NjMhMSxOaWdodCBGbGFzaDo2MiMjMDo6IzA6MCNCMjcxMyMxIyMwIzA=)
 
 ## Lights Configuration
 
